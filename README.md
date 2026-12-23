@@ -193,7 +193,7 @@ A constructed creative universe. A typeface drawn from Sanskrit phonemes. Wing r
 
 <div align="center">
 
-[![portfolio](https://img.shields.io/badge/-portfolio-f0529c?style=for-the-badge)](https://pranjalsuthar.com)  [![all my links](https://img.shields.io/badge/-all%20my%20links-f0529c?style=for-the-badge)](https://links.pranjalsuthar.com)  [![writing](https://img.shields.io/badge/-writing-f0529c?style=for-the-badge)](https://ayumyueowlovesstrawberry.substack.com)  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-f0529c?style=for-the-badge)](https://www.linkedin.com/in/sutharpranjal)  [![email](https://img.shields.io/badge/-email-f0529c?style=for-the-badge)](mailto:work@pranjalsuthar.com)
+[![portfolio](https://img.shields.io/badge/-portfolio-f0529c?style=for-the-badge)](https://pranjalsuthar.com)  [![all my links](https://img.shields.io/badge/-all%20my%20links-f0529c?style=for-the-badge)](https://links.pranjalsuthar.com)  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-f0529c?style=for-the-badge)](https://www.linkedin.com/in/sutharpranjal)  [![email](https://img.shields.io/badge/-email-f0529c?style=for-the-badge)](mailto:work@pranjalsuthar.com)
 
 </div>
 
