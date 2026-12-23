@@ -20,13 +20,13 @@
 
 <br/>
 
-creative direction. brand worlds. no engineering degree. six websites and apps live on the internet.
+creative direction. brand worlds. no engineering degree. seven websites and apps live on the internet.
 
 I didn't wait to be qualified. I just started.
 
 I build the whole world around a brand: what it says, how it's made, and the systems that hold it together when the aesthetic wears off. I studied psychology for five years, then wrote, designed, coded and strategised for founders and brands around the world. Until October 2026 I ran the systems behind Home Abroad, a Substack publication that grew from 1,000 to 2,100+ readers while I was there, and I co-founded Atelier, a Substack positioning studio. Now I'm independent, working my way toward creative director.
 
-I also build things when an idea won't leave me alone. A 3D globe for finding where you belong. A Windows 98 file explorer for sitting with AI displacement. A wall where a whole community pinned up their housewarming notes. A painted, scroll-driven site and a free AI tool that reads your Substack and scores it out of 100. A portfolio told as a fairytale. None of these were assigned. All of them are live.
+I also build things when an idea won't leave me alone. A 3D globe for finding where you belong. A Windows 98 file explorer for sitting with AI displacement. A wall where a whole community pinned up their housewarming notes. A painted, scroll-driven site and a free AI tool that reads your Substack and scores it out of 100. A portfolio told as a fairytale. A flower that blooms before your meetings. None of these were assigned. All of them are live.
 
 The bigger project is **Angels in the Grey Zone**, a creative universe I'm building from scratch: an original typeface, written mythology, and pan-Asian visual references handled with actual research. The premise is that moral complexity is the most honest design material available, and most brands are too afraid to touch it.
 
@@ -70,6 +70,19 @@ open to remote projects, collabs, and conversations worth having.
 <br/>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+**Peace Out** *(new)*
+
+[![visit the site →](https://img.shields.io/badge/-visit%20the%20site%20%E2%86%92-f0529c?style=flat-square)](https://peaceout.pranjalsuthar.com) [![see the code →](https://img.shields.io/badge/-see%20the%20code%20%E2%86%92-f0529c?style=flat-square)](https://github.com/pranjalsuthar-555/flower-clock)
+
+A flower blooms before your meeting, and brings back what you promised last time. Write one line after a call and it returns when you meet the same people again. Every meeting leaves a stem to arrange, borrowed from ikebana. Free, for web and Windows.
+
+`Tauri` `Rust` `JavaScript` `Google Calendar`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
